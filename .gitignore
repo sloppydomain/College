@@ -1,0 +1,42 @@
+# Operating System Files
+*.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Compiled C/C++
+*.exe
+*.exe.stackdump
+*.o
+*.obj
+*.out
+*.app
+*.dll
+*.lib
+*.so
+*.dylib
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.manifest
+*.spec
+*.installer
+venv/
+env/
+.env
+
+# Logs
+*.log
+*.tlog
+
+# Build directories
+bin/
+obj/
+build/
+dist/
